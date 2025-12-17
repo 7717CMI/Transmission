@@ -1,0 +1,53 @@
+{
+  "Global": {
+    "By Installation Type": {},
+    "By Voltage Level (kV)": {},
+    "By Current Type": {},
+    "By Project / Contract Model": {},
+    "By Application": {
+      "Renewable Energy Integration": {
+        "Wind Power Evacuation": {},
+        "Solar Power Evacuation": {},
+        "Hydropower Evacuation": {}
+      }
+    },
+    "By Buyer Type": {},
+    "By Region": {
+      "Middle East & Africa": {
+        "GCC": {},
+        "South Africa": {},
+        "Rest of Middle East & Africa": {}
+      },
+      "Latin America": {
+        "Brazil": {},
+        "Argentina": {},
+        "Mexico": {},
+        "Rest of Latin America": {}
+      },
+      "ASEAN": {
+        "Indonesia": {},
+        "Thailand": {},
+        "Singapore": {},
+        "Philippines": {},
+        "Vietnam": {},
+        "Malaysia": {},
+        "Rest of ASEAN": {}
+      },
+      "SAARC Region": {
+        "India": {},
+        "Bangladesh": {},
+        "Pakistan": {},
+        "Sri Lanka": {},
+        "Rest of SAARC Region": {}
+      },
+      "CIS Region": {
+        "Russia": {},
+        "Kazakhstan": {},
+        "Kyrgyzstan": {},
+        "Uzbekistan": {},
+        "Azerbaijan": {},
+        "Rest of CIS Region": {}
+      }
+    }
+  }
+}
